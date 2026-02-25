@@ -1,0 +1,70 @@
+<mvc:View controllerName="project1.controller.Media1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:u="sap.ui.unified" 
+    xmlns:smarttable="sap.ui.comp.smarttable"
+    xmlns:p13n="sap.ui.comp.p13n">
+
+    <Page id="page" title="{i18n>title}"> 
+
+    
+       <smarttable:SmartTable
+    id="SmartTableId"
+    tableType="ResponsiveTable"
+    entitySet="MediaFile"
+    placeToolbarInTable="true"
+    class="sapUiSmallMarginTop"
+    enableAutoBinding="true"
+    showRowCount="true"
+    useTablePersonalisation="true"
+    >
+    
+     <smarttable:customToolbar>
+        <OverflowToolbar id="_IDGenOverflowToolbar1">
+            <ToolbarSpacer id="_IDGenToolbarSpacer1" />
+            <u:FileUploader id="_IDGenFileUploader"
+                name="myFileUpload"
+                icon="sap-icon://add" 
+                buttonOnly="true"
+                buttonText="Upload Media"
+                uploadUrl="/odata/v2/media/MediaFile" 
+                useMultipart="false"
+                sendXHR="true"
+                change="onUploadChange"
+                uploadComplete="onUploadCompleted" />
+        </OverflowToolbar>
+    </smarttable:customToolbar>
+
+
+    <Table id="_IDGenTable" growing="true">
+
+<columns>
+    <Column id="_IDGenColumn8">
+        <customData>
+            <core:CustomData key="p13nData" 
+                value='\{"columnKey": "fileName", "leadingProperty": "fileName", "sortProperty": "fileName", "filterProperty": "fileName"\}' />
+        </customData>
+        <Label id="_IDGenLabel7" text="File Name" />
+    </Column>
+
+    <Column id="_IDGenColumn9">
+        <customData>
+            <core:CustomData key="p13nData" 
+                value='\{"columnKey": "mediaType", "leadingProperty": "mediaType", "sortProperty": "mediaType", "filterProperty": "mediaType"\}' />
+        </customData>
+        <Label id="_IDGenLabel8" text="Media Type" />
+    </Column>
+</columns>
+        <items>
+            <ColumnListItem id="_IDGenColumnListItem1" type="Active"> 
+                <cells>
+                    <Link id="_IDGenLink" text="{fileName}" press="_onDocumentLinkPress" />
+                    <Text id="_IDGenText11" text="{mediaType}" />
+                </cells>
+            </ColumnListItem>
+        </items>
+    </Table>
+</smarttable:SmartTable>
+    </Page>
+</mvc:View>

@@ -1,0 +1,4 @@
+ID,subject,body,sender_ID,recipient,sentAt
+8d7a1234-5678-90ab-cdef-1234567890ab,Welcome to the Blog,Hi Gokul! We are excited to have you here.,a2b3c4d5-e6f7-g8h9-i0j1-k2l3m4n5o6p7,gokul@gmail.com,2026-01-31T10:00:00Z
+9e8b2345-6789-01bc-defg-2345678901bc,Security Alert,Your account was accessed from a new device.,a2b3c4d5-e6f7-g8h9-i0j1-k2l3m4n5o6p7,gokul@gmail.com,2026-01-31T10:45:00Z
+0f9c3456-7890-12cd-efgh-3456789012cd,Weekly Recap,Explore the newest job postings for Frontend Engineers.,a2b3c4d5-e6f7-g8h9-i0j1-k2l3m4n5o6p7,gokul@gmail.com,2026-01-31T10:57:00Z

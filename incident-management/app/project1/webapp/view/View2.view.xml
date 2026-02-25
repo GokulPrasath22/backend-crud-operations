@@ -1,0 +1,126 @@
+<mvc:View
+    controllerName="project1.controller.View2"
+    displayBlock="true"
+    height="100%"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:uxap="sap.uxap">
+
+    <Page id="_IDGenPage"
+        title="Second Page"
+        showNavButton="true"
+        navButtonPress="onBack">
+
+        <content>
+            <uxap:ObjectPageLayout id="ObjectPageLayout">
+                <uxap:headerTitle>
+                    <uxap:ObjectPageHeader id="_IDGenObjectPageHeader1" objectTitle="Single View"/>
+                 <uxap:ObjectPageDynamicHeaderTitle id="_IDGenObjectPageDynamicHeaderTitle">
+				<uxap:actions>
+					<Button id="edit" text="Edit"  press="handleEditPress" />
+					<Button id="save" text="Save" type="Emphasized" visible="false" press="handleSavePress" />
+					<Button id="cancel" text="Cancel" visible="false" press="handleCancelPress" />
+					<!-- <OverflowToolbarButton icon="sap-icon://action" type="Transparent" text="Share" tooltip="action"/> -->
+				</uxap:actions>   
+                </uxap:ObjectPageDynamicHeaderTitle>                       
+                </uxap:headerTitle>
+
+                <uxap:sections>
+                    <uxap:ObjectPageSection id="_IDGenObjectPageSection" title="Example" titleUppercase="false">
+                        <uxap:subSections>
+                            <uxap:ObjectPageSubSection id="_IDGenObjectPageSubSection" title="Details" titleUppercase="false">
+                                <uxap:blocks>
+<!--          
+                                    <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+                                        <Text id="_IDGenText4" text="This is Object Page Content"/>
+                                        <Text id="_IDGenText5" text="Data will come here"/>
+                                    </VBox> -->
+
+
+	<VBox id="_IDGenVBox2" class="sapUiSmallMargin">
+		<f:SimpleForm id="SimpleFormDisplay354"
+			editable="false"
+			layout="ResponsiveGridLayout"
+			title="Address"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false" >
+			<f:content>
+				<Label id="_IDGenLabel4" text="Title" />
+				<Input id="titleedit" value="{title}" editable="false"/>
+				<Label id="_IDGenLabel5" text="Customer ID" />
+				<Input id="CustomerIDedit" value="{customer_ID} " editable="false"/>
+				<Label id="_IDGenLabel6" text="Urgency" />
+				<Input id="Urgencyedit" value="{urgency/code}" editable="false"/>
+                <Label id="_IDGenLabel3" text="Status" />
+				<Input id="statusedit" value="{status/code}" editable="false"/>
+			</f:content>
+		</f:SimpleForm>
+	</VBox>                           
+                            </uxap:blocks>
+                            </uxap:ObjectPageSubSection>
+                        </uxap:subSections>
+                    </uxap:ObjectPageSection>
+<uxap:ObjectPageSection id="conversationSection" titleUppercase="false" title="Conversation History" >
+    <uxap:subSections>
+        <uxap:ObjectPageSubSection id="conversationSubSection" titleUppercase="false">
+            <uxap:blocks>
+                <Table mode="MultiSelect" id="conversationTable" items="{conversation}">
+                    <headerToolbar>
+                        <OverflowToolbar id="otbConversation">
+                            <Title id="_IDGenTitle2" text="Messages"/>
+                            <ToolbarSpacer id="_IDGenToolbarSpacer2" />
+                            <Button id="delete" text="Delete"  press="deletePress" />
+                            <Button id="addMessage" text="Add Message" type="Transparent" press="onAddMessage" />
+                        </OverflowToolbar>
+                    </headerToolbar>
+                    <columns>
+                        <Column id="_IDGenColumn4" width="150px">
+                            <Text id="_IDGenText5" text="Author"/>
+                        </Column>
+                        <Column id="_IDGenColumn5">
+                            <Text id="_IDGenText6" text="Message" />
+                        </Column>
+                        <Column id="_IDGenColumn6" hAlign="End" width="200px">
+                            <Text id="_IDGenText7" text="Date" />
+                        </Column>
+                    </columns>
+                    <items>
+                        <ColumnListItem id="_IDGenColumnListItem2">
+                            <cells>
+                                <ObjectIdentifier id="_IDGenObjectIdentifier1" title="{author}" />
+                                <Text id="_IDGenText8" text="{message}" />
+                                <Text id="_IDGenText9" text="{
+                                    path: 'timestamp',
+                                    type: 'sap.ui.model.type.DateTime',
+                                    formatOptions: {
+                                        style: 'medium'
+                                    }
+                                }" />
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+            </uxap:blocks>
+        </uxap:ObjectPageSubSection>
+    </uxap:subSections>
+</uxap:ObjectPageSection>                 
+                </uxap:sections>
+            </uxap:ObjectPageLayout>
+            </content>
+
+
+    </Page>
+</mvc:View>
+

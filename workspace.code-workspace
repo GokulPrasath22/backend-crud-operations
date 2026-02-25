@@ -1,0 +1,14 @@
+{
+    "folders": [
+        {
+            "path": "BusinessPartner"
+        },
+        {
+            "name": "fioriElements",
+            "path": "fioriElements"
+        }
+    ],
+    "settings": {
+        "SAP HANA Database Explorer.ShowXsAdvancedConnections": true
+    }
+}

@@ -1,0 +1,57 @@
+<mvc:View
+    controllerName="project1.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:unified="sap.ui.unified"
+    xmlns:core="sap.ui.core">
+
+    <Page title="Team Calendar">
+        <content>
+
+            <PlanningCalendar
+                id="teamCalendar"
+                viewKey="Day"
+                rowSelectionChange="onMemberSelect"
+                rows="{teamModel>/TeamMembers}">
+
+                <toolbarContent>
+                    <Button text="Today" press="onTodayPress" />
+
+                    <SegmentedButton selectedKey="Day" selectionChange="onViewChange">
+                        <items>
+                            <SegmentedButtonItem key="Day" text="Day"/>
+                            <SegmentedButtonItem key="Week" text="Week"/>
+                            <SegmentedButtonItem key="Month" text="Month"/>                           
+                        </items>
+                    </SegmentedButton>
+
+                    <Button text="Create" type="Emphasized" press="onCreateAppointment"/>
+                </toolbarContent>
+
+                <rows>
+                    <PlanningCalendarRow
+                        title="{teamModel>name}"
+                        text="{teamModel>position}"
+                        icon="{teamModel>photo}"
+                        appointments="{
+                            path:'teamModel>appointments',
+                            templateShareable:false
+                        }">
+
+                        <appointments>
+                            <unified:CalendarAppointment
+                                title="{title}"
+                                text="{info}"
+                                type="{type}"
+                                startDate="{startDate}"
+                                endDate="{endDate}" />
+                        </appointments>
+
+                    </PlanningCalendarRow>
+                </rows>
+
+            </PlanningCalendar>
+
+        </content>
+    </Page>
+</mvc:View>

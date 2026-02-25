@@ -1,0 +1,4 @@
+ID,memberID_ID,title,startDate,endDate,type,info
+b42c3d16-a106-4057-9a85-6b744c4f7447,ddc8f8b5-a324-4237-b270-49b0d4799c92,Daily Scrum,2018-10-28T09:00:00Z,2018-10-28T09:30:00Z,Type01,Standup meeting
+c847d19a-187f-49a2-bd89-ccb8f3b98a69,2d15b980-84f6-42dd-ba58-f707ebe25fd7,Client Call,2018-10-28T11:00:00Z,2018-10-28T12:00:00Z,Type02,Project discussion
+39c9be27-d71c-4294-85d2-93471521052f,ede74ec6-792c-4036-848a-323cde7fef59,Coding Task,2018-10-28T14:00:00Z,2018-10-28T17:00:00Z,Type03,Feature development

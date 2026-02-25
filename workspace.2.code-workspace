@@ -1,0 +1,10 @@
+{
+    "folders": [
+        {
+            "path": "project3"
+        }
+    ],
+    "settings": {
+        "SAP HANA Database Explorer.ShowXsAdvancedConnections": true
+    }
+}

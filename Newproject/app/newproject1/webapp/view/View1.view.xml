@@ -1,0 +1,39 @@
+<mvc:View controllerName="newproject1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+    <App id="app">
+            <Page id="loginPage">
+                <content>
+                    <FlexBox id="_IDGenFlexBox" alignItems="Center" justifyContent="Center" height="100%">
+                        <items>
+                            <Panel id="_IDGenPanel" width="350px" accessibleRole="Region" class="sapUiHeaderByline">
+                                <headerToolbar>
+                                    <Toolbar id="_IDGenToolbar" height="3rem">
+                                        <Title id="_IDGenTitle" text="Welcome Back" />
+                                        <ToolbarSpacer id="_IDGenToolbarSpacer" />
+                                        <core:Icon id="_IDGenIcon1" xmlns:core="sap.ui.core" src="sap-icon://customer" />
+                                    </Toolbar>
+                                </headerToolbar>
+                                <content>
+                                    <VBox id="_IDGenVBox" class="sapUiSmallMargin" spacing="0.5rem">
+                                        <Label id="_IDGenLabel" text="Email Address" />
+                                        <Input id="emailInput" type="Email" placeholder="Enter email" />
+                                        
+                                        <Label id="_IDGenLabel1" text="Password" />
+                                        <Input id="passwordInput" type="Password" placeholder="Enter password" />
+                                        
+                                        <Button id="_IDGenButton" text="Login" 
+                                                type="Emphasized" 
+                                                press="onLogin" 
+                                                width="100%" 
+                                                class="sapUiSmallMarginTop" />
+                                    </VBox>
+                                </content>
+                            </Panel>
+                        </items>
+                    </FlexBox>
+                </content>
+            </Page>
+    </App>
+</mvc:View>

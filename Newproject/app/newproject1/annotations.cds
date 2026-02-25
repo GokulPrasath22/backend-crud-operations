@@ -1,0 +1,1 @@
+using my.blog.BlogService as service from '../../srv/service';

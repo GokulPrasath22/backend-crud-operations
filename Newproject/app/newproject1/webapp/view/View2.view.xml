@@ -1,0 +1,72 @@
+<mvc:View
+    controllerName="newproject1.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page id="_IDGenPage" showHeader="false">
+
+        <content>
+
+            <!-- TOP BAR -->
+            <OverflowToolbar id="_IDGenOverflowToolbar" class="sapUiMediumMarginTopBottom">
+                <Button id="_IDGenButton1" icon="sap-icon://menu2" type="Transparent" />
+                <Title id="_IDGenTitle1" text="Gmail" />
+                <ToolbarSpacer id="_IDGenToolbarSpacer1" width="5%" />
+                <SearchField id="_IDGenSearchField" width="40%" placeholder="Search mail" />
+                <ToolbarSpacer id="_IDGenToolbarSpacer2" />
+                <Avatar id="userAvatar" src="sap-icon://customer" displaySize="XS" press="onAvatarPress" class="sapUiTinyMarginEnd" />
+            </OverflowToolbar>
+
+            <!-- TABS -->
+            <IconTabBar id="_IDGenIconTabBar" expandable="false">
+
+                <items>
+
+                    <!-- PRIMARY -->
+                    <IconTabFilter id="_IDGenIconTabFilter1" icon="sap-icon://inbox" text="Inbox">
+                        <List id="_IDGenList" items="{mail>/Primary}">
+                            <items>
+                                <ColumnListItem id="_IDGenColumnListItem">
+                                    <cells>
+                                        <Text id="_IDGenText" text="{mail>sender}" />
+                                        <Text id="_IDGenText1" text="{mail>subject}" />
+                                        <Text id="_IDGenText2" text="{mail>time}" />
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+                        </List>
+                    </IconTabFilter>
+
+                    <IconTabFilter
+                        id="socialTab"
+                        icon="sap-icon://group"
+                        text="Send"
+                        count="{= ${mail>/Social}.length }">
+
+                        <List id="_IDGenList1" items="{mail>/Social}">
+                            <items>
+                                    <StandardListItem id="_IDGenStandardListItem"
+                                    title="{mail>subject}"
+                                    description="{= 'To: ' + ${mail>sender} + ' — ' + ${mail>preview} }"
+                                    info="{mail>time}"
+                                    infoState="Success" />
+                            </items>
+                        </List>
+                        
+                    </IconTabFilter>
+                    <!-- PROMOTIONS -->
+                    <IconTabFilter id="_IDGenIconTabFilter2" icon="sap-icon://tag" text="Promotions" />
+
+                </items>
+            </IconTabBar>                 
+        </content>
+        <Button id="_IDGenButton2"
+                            text="Compose"
+                            icon="sap-icon://email"
+                            type="Emphasized"
+                            press="onComposePress"
+                            class="sapUiSmallMarginTop"/>
+    </Page>
+</mvc:View>

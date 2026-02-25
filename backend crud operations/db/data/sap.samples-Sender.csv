@@ -1,0 +1,4 @@
+ID;name;hasPrimeShipping;defaultPackagePriority;typeOfSender
+11;Amazon;true;A;daily
+12;Flipkart;false;B;weekly
+13;Meesho;true;B;monthly

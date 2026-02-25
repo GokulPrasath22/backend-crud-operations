@@ -1,0 +1,3 @@
+### Get the nested structure using the new AdminService path
+GET http://localhost:4004/odata/v4/admin/Authors
+?$expand=address($expand=town)

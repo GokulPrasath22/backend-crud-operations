@@ -1,0 +1,52 @@
+<mvc:View controllerName="project1.controller.View1"
+     xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page>
+        <content>
+
+            <VBox class="sapUiSmallMargin">
+            <Text text="Creat List:"/>
+                <Input id="empIdInput" placeholder="Enter Employee ID"/>
+                <Input id="nameInput" placeholder="Enter Name"/>
+                <Input id="roleInput" placeholder="Enter Role"/>
+                <Input id="salaryInput" placeholder="Enter Salary" type="Number"/>
+
+                <HBox class="sapUiSmallMarginTop" justifyContent="SpaceBetween">
+                    <Button text="Create" type="Emphasized" press="onCreate"/>
+                    <Button text="Update" press="onUpdate"/>
+                    <Button text="Delete" type="Reject" press="onDelete"/>
+                    <!-- <Button text="Clear" press="onClear"/> -->
+                </HBox>
+
+                <Table
+    id="empTable"
+    mode="MultiSelect"
+    items="{empModel>/Employees}"
+    class="sapUiSmallMarginTop">
+
+    <columns>
+        <Column><Text text="ID"/></Column>
+        <Column><Text text="Name"/></Column>
+        <Column><Text text="Role"/></Column>
+        <Column><Text text="Salary"/></Column>
+    </columns>
+
+    <items>
+        <ColumnListItem>
+            <cells>
+                <Text text="{empModel>ID}" />
+                <Input value="{empModel>name}" />
+                <Input value="{empModel>role}" />
+                <Input value="{empModel>salary}" type="Number" />
+            </cells>
+        </ColumnListItem>
+    </items>
+</Table>
+
+            </VBox>
+
+        </content>
+    </Page>
+
+</mvc:View>

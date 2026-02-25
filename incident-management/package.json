@@ -1,0 +1,56 @@
+{
+  "name": "incident-management",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js-community/odata-v2-adapter": "^1.15.8",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4.3.1",
+    "@sap-cloud-sdk/resilience": "^4",
+    "@sap-cloud-sdk/util": "^4.3.1",
+    "@sap/cds": "^8",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-incidents": "cds watch --open ns.incidents/index.html?sap-ui-xx-viewCache=false",
+    "watch-project1": "cds watch --open project1/index.html?sap-ui-xx-viewCache=false",
+    "watch-project2": "cds watch --open project2/index.html?sap-ui-xx-viewCache=false",
+    "watch-project3": "cds watch --open project3/index.html?sap-ui-xx-viewCache=false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/incidents"
+  ],
+  "cds": {
+    "requires": {
+      "weatherservice": {
+        "kind": "rest",
+        "credentials": {
+          "url": "https://api.openweathermap.org",
+          "requestTimeout": 30000
+        }
+      },
+      "db": {
+        "kind": "sql"
+      },
+      "API_BUSINESS_PARTNER": {
+        "kind": "odata-v2",
+        "model": "srv/external/API_BUSINESS_PARTNER",
+        "credentials": {
+          "url": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER",
+          "headers": {
+            "apikey": "ClS62xFCe1yl8VrVFUuLtpTsUGO4OVeI"
+          }
+        }
+      }
+    }
+  }
+}

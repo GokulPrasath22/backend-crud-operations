@@ -1,0 +1,87 @@
+<!-- <mvc:View controllerName="project1.controller.View3"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage"
+        title="Second Page"
+        showNavButton="true"
+        navButtonPress="onBack">
+    </Page>    
+</mvc:View> -->
+<mvc:View
+    controllerName="project1.controller.View3"
+    displayBlock="true"
+    height="100%"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:uxap="sap.uxap">
+
+    <Page id="_IDGenPage"
+        title="Second Page"
+        showNavButton="true"
+        navButtonPress="onBack">
+
+        <content>
+            <uxap:ObjectPageLayout id="ObjectPageLayout">
+                <uxap:sections>
+                    <uxap:ObjectPageSection id="_IDGenObjectPageSection" title="" titleUppercase="false">
+                        <uxap:subSections>
+                            <uxap:ObjectPageSubSection id="_IDGenObjectPageSubSection" title="" titleUppercase="false">
+                                <uxap:blocks>
+<!--          
+                                    <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+                                        <Text id="_IDGenText4" text="This is Object Page Content"/>
+                                        <Text id="_IDGenText5" text="Data will come here"/>
+                                    </VBox> -->
+
+	
+
+	<VBox id="_IDGenVBox" class="sapUiSmallMargin">
+		<f:SimpleForm id="SimpleFormDisplay354"
+			editable="false"
+			layout="ResponsiveGridLayout"
+			title="Create Table"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false" >
+			<f:content>
+				<Label id="_IDGenLabel" text="Title" />
+				<Input id="titleedit" value="{title}" editable="false"/>
+				<Label id="_IDGenLabel1" text="Customer ID" />
+				<Input id="CustomerIDedit" value="{customer_ID} " editable="false"/>
+				<Label id="_IDGenLabel2" text="Urgency" />
+				<Input id="Urgencyedit" value="{urgency_code}" editable="false"/>
+                <Label id="_IDGenLabel3" text="Status" />
+				<Input id="statusedit" value="{status/code}" editable="false"/>
+			</f:content>
+		</f:SimpleForm>
+	</VBox>
+                                </uxap:blocks>
+                            </uxap:ObjectPageSubSection>
+                        </uxap:subSections>
+                    </uxap:ObjectPageSection>
+                </uxap:sections>
+
+            </uxap:ObjectPageLayout>
+        </content>
+        <footer>
+			<OverflowToolbar id="_IDGenOverflowToolbar">
+				<ToolbarSpacer id="_IDGenToolbarSpacer2"/>
+				<Button id="_IDGenButton" type="Accept" text="Create" press="onCreatePress"/>
+			</OverflowToolbar>
+		</footer>
+    </Page>
+</mvc:View>
+
